@@ -37,7 +37,7 @@ export function Navbar() {
   };
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+    `whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition-colors xl:px-3 ${
       isActive
         ? 'bg-sage-100 text-forest-900 font-semibold'
         : 'text-forest-800 hover:bg-ivory-200 hover:text-forest-900'
@@ -45,7 +45,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-ivory-300 bg-ivory-50/95 backdrop-blur-sm">
-      <div className="container-page flex h-16 items-center justify-between gap-4">
+      <div className="container-page flex h-16 items-center justify-between gap-3">
         {/* Brand */}
         <Link
           to="/"
@@ -119,7 +119,7 @@ export function Navbar() {
         </nav>
 
         {/* Search + Auth Desktop */}
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden shrink-0 items-center gap-2.5 md:flex">
           <form onSubmit={handleSearch} role="search" className="relative">
             <label htmlFor="desktop-global-search" className="sr-only">
               Search lessons and vocabulary
@@ -133,8 +133,8 @@ export function Navbar() {
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search lessons, words..."
-              className="w-44 rounded-lg border border-ivory-300 bg-white py-1.5 pl-9 pr-3 text-sm text-forest-900 placeholder:text-forest-700/50 focus:w-56 focus:border-sage-500 focus:outline-none transition-all"
+              placeholder="Search..."
+              className="w-36 rounded-lg border border-ivory-300 bg-white py-1.5 pl-9 pr-3 text-sm text-forest-900 placeholder:text-forest-700/50 transition-all focus:w-48 focus:border-sage-500 focus:outline-none xl:w-44"
             />
           </form>
 
@@ -142,7 +142,7 @@ export function Navbar() {
             <div className="flex items-center gap-2">
               <Link
                 to="/progress"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-ivory-300 bg-white px-3 py-1.5 text-sm font-medium text-forest-800 hover:bg-sage-50"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg border border-ivory-300 bg-white px-3 py-1.5 text-sm font-medium text-forest-800 hover:bg-sage-50"
               >
                 <User className="h-4 w-4 text-sage-600" aria-hidden="true" />
                 <span className="max-w-[110px] truncate">
@@ -152,17 +152,17 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={signOut}
-                className="rounded-lg px-2.5 py-1.5 text-sm font-medium text-forest-700 hover:bg-ivory-200"
+                className="whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm font-medium text-forest-700 hover:bg-ivory-200"
               >
                 Log out
               </button>
             </div>
           ) : (
             <div className="flex items-center gap-2">
-              <Link to="/auth" className="btn-secondary px-3.5 py-1.5 text-sm">
+              <Link to="/auth" className="btn-secondary whitespace-nowrap px-3.5 py-1.5 text-sm">
                 Log in
               </Link>
-              <Link to="/auth?mode=register" className="btn-primary px-3.5 py-1.5 text-sm">
+              <Link to="/auth?mode=register" className="btn-primary whitespace-nowrap px-3.5 py-1.5 text-sm">
                 Create Account
               </Link>
             </div>
