@@ -58,3 +58,6 @@ See [docs/DEPLOYMENT_AND_OPERATIONS.md](docs/DEPLOYMENT_AND_OPERATIONS.md) for:
 - Database backup & recovery instructions
 - Vercel and GitHub deployment steps
 - Guide for adding future lessons, vocabulary, and quiz questions
+
+## Website Link
+https://everyday-english-three.vercel.app/
